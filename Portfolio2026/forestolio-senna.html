@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+  <html lang="en" data-theme="night">
+  <head>
+    <meta charset="utf-8">
+    <title>Senna's Forestolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&family=Saira+Stencil+One&family=Sekuya&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./src/css/style.css">
+    <script src="./src/js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="sr skip" href="#projects">Skip to projects</a>
+    <div id="world" aria-hidden="true">
+      <div id="stars"></div>
+      <div id="moon"></div>
+      <svg id="sun" viewBox="-70 -70 140 140">
+        <g class="rays" id="rays"></g>
+        <defs>
+          <radialGradient id="sg">
+            <stop offset="0" stop-color="#fff9c4"/>
+            <stop offset=".7" stop-color="#ffd24a"/>
+            <stop offset="1" stop-color="#ffb22e"/>
+          </radialGradient>
+        </defs>
+        <circle r="30" fill="url(#sg)"/>
+      </svg>
+      <div class="lay far" id="far"></div><div class="lay mid" id="mid"><div class="hill"></div></div>
+    </div>
+
+    <main id="sc" tabindex="0" aria-label="The forest. Scroll sideways, swipe or use the arrow keys to travel along the path.">
+    <div id="track">
+      <svg class="path" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C60 20 120 90 200 55S340 20 400 60 560 90 620 50 800 20 880 60 960 80 1000 55"/></svg>
+      <div class="ground"></div><div id="flora" aria-hidden="true"></div>
+
+      <section class="sec intro" id="home">
+        <div>
+          <h1>Welcome to Senna’s forest</h1>
+          <p>This is my school portfolio. Follow the glowing path: first my projects, then what I have learned, then a little about me.</p>
+        </div>
+        <div class="owltree" aria-hidden="true"><svg class="oc" id="oc" viewBox="0 0 400 220"></svg></div>
+        <button class="owl" id="owl" aria-label="Owl: tap to hear a hint"><span class="say" role="status"></span>
+          <svg viewBox="0 0 200 150" aria-hidden="true">
+            <path d="M205 126C160 120 100 126 20 120" stroke="#5a3320" stroke-width="14" stroke-linecap="round" fill="none"/>
+            <path d="M30 120l-12-24M60 122l-6-20" stroke="#5a3320" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="18" cy="94" rx="9" ry="5" fill="#4a9a52" transform="rotate(-50 18 94)"/><ellipse cx="54" cy="100" rx="8" ry="4.5" fill="#6bc06a" transform="rotate(-70 54 100)"/>
+            <ellipse cx="100" cy="90" rx="34" ry="38" fill="#6e4f9a"/><ellipse cx="100" cy="100" rx="22" ry="28" fill="#e7d3ff"/>
+            <path d="M86 86q14 10 28 0M86 100q14 10 28 0M88 114q12 9 24 0" stroke="#9a7fd0" fill="none" stroke-width="3" stroke-linecap="round"/>
+            <path d="M68 72c-14 20-10 44 6 54c4-20 6-38-6-54zM132 72c14 20 10 44-6 54c-4-20-6-38 6-54z" fill="#4e3678"/>
+            <path d="M88 126v-8M96 127v-8M104 127v-8M112 126v-8" stroke="#ff9a3d" stroke-width="4" stroke-linecap="round"/>
+            <g class="head"><ellipse cx="100" cy="54" rx="37" ry="30" fill="#7d5cae"/><path d="M68 34l-6-22l22 12zM132 34l6-22l-22 12z" fill="#6e4f9a"/>
+              <circle cx="84" cy="54" r="15" fill="#f4e6ff"/><circle cx="116" cy="54" r="15" fill="#f4e6ff"/><circle cx="84" cy="54" r="10.5" fill="#ffc93c"/><circle cx="116" cy="54" r="10.5" fill="#ffc93c"/>
+              <circle class="pu" cx="84" cy="54" r="5" fill="#1b1033"/><circle class="pu" cx="116" cy="54" r="5" fill="#1b1033"/>
+              <ellipse class="lid" cx="84" cy="54" rx="15.5" ry="15.5"/><ellipse class="lid" cx="116" cy="54" rx="15.5" ry="15.5"/>
+              <path d="M94 64l6 12l6-12z" fill="#ff9a3d"/></g>
+          </svg></button>
+      </section>
+
+      <section class="sec projects" id="projects" aria-labelledby="pr-h">
+        <span class="sign" id="pr-h">Projects: the path so far</span>
+        <p class="lead">Follow the path and tap a mushroom to open a project. They are in order, so you can see how my skills grew.</p>
+        <div class="shrooms" id="cards"></div>
+      </section>
+
+      <section class="sec learning" id="learning" aria-labelledby="le-h">
+        <span class="sign" id="le-h">Learning &amp; Experiments</span>
+        <p class="lead">A trail of stones: each one is a subject, skill or experiment from school.</p>
+        <div class="trail" id="trail"></div>
+        <button class="fire" id="fire" aria-label="Campfire: tap to stoke the fire"><span class="say" role="status">Crackle! Warm up and keep exploring.</span>
+          <svg viewBox="0 0 320 170" aria-hidden="true"><defs><path id="fp" d="M110 138C84 138 78 112 94 92C96 104 104 104 106 92C102 74 116 62 122 40C132 66 144 86 138 112C136 128 126 138 110 138Z"/></defs>
+            <g transform="translate(100 0)"><g id="stBack"></g>
+              <g transform="rotate(-14 110 138)"><rect x="60" y="130" width="100" height="17" rx="8" fill="#6b3d26"/><ellipse cx="60" cy="138.5" rx="5" ry="8.5" fill="#b07c52"/></g>
+              <g transform="rotate(14 110 138)"><rect x="60" y="130" width="100" height="17" rx="8" fill="#5a3320"/><ellipse cx="160" cy="138.5" rx="5" ry="8.5" fill="#a8744c"/></g>
+              <g class="flames"><g class="fl"><use href="#fp" fill="#ff4f2c"/></g><g class="fl b"><use href="#fp" fill="#ff9a2c" transform="translate(110 138) scale(.74) translate(-110 -138)"/></g><g class="fl c"><use href="#fp" fill="#ffe066" transform="translate(110 138) scale(.46) translate(-110 -138)"/></g></g>
+              <circle class="em" cx="100" cy="100" r="2.5" style="--x:-14px;animation-delay:0s"/><circle class="em" cx="118" cy="96" r="2" style="--x:12px;animation-delay:.8s"/><circle class="em" cx="110" cy="104" r="2.2" style="--x:4px;animation-delay:1.5s"/>
+              <g id="stFront"></g></g>
+            <rect x="6" y="122" width="108" height="34" rx="17" fill="#6b3d26"/><ellipse cx="108" cy="139" rx="7" ry="16" fill="#b07c52"/><path d="M20 132h70M26 144h60" stroke="#4a2716" stroke-width="3" stroke-linecap="round"/>
+          </svg></button>
+      </section>
+
+      <section class="sec about" id="about" aria-labelledby="ab-h">
+        <div class="bigtree">
+          <svg viewBox="0 0 500 700" aria-hidden="true"><defs><linearGradient id="bk" x1="0" x2="1"><stop offset="0" style="stop-color:var(--b3)"/><stop offset=".5" style="stop-color:var(--b1)"/><stop offset="1" style="stop-color:var(--b2)"/></linearGradient></defs>
+            <path d="M190 400C150 360 110 330 70 250M310 380C350 340 400 300 440 230" style="stroke:var(--b1)" stroke-width="30" stroke-linecap="round" fill="none"/>
+            <path fill="url(#bk)" d="M168 330C172 420 168 520 158 630C150 668 110 690 60 700L440 700C390 690 350 668 342 630C332 520 328 420 332 330Z"/>
+            <path d="M205 360C210 450 200 560 190 660M250 340C255 450 250 560 250 670M295 360C290 450 300 560 310 660" style="stroke:var(--b2)" stroke-width="5" fill="none" opacity=".55" stroke-linecap="round"/>
+            <path d="M160 630C152 600 160 560 170 540C176 570 172 610 182 650Z" fill="#4a9a52"/><path d="M60 700C100 690 130 676 150 650L160 700Z" fill="#3f8a46" opacity=".85"/>
+            <g id="canopy"></g><g id="lights"></g></svg>
+          <button class="poster" id="poster" aria-label="Wanted poster of Senna. Read the About text"><i class="pin" aria-hidden="true"></i><b>WANTED</b><div class="pic" id="pic">✎ Add portrait</div><strong>SENNA</strong><small>Reward: your feedback ✦</small></button>
+        </div>
+        <div class="panel nature" id="aboutPanel" tabindex="-1"><div class="in">
+          <div class="portrait" id="portrait"></div><h2 id="ab-h">About Senna</h2><div id="aboutBody"></div></div></div>
+      </section>
+
+      <section class="sec contact" id="contact" aria-labelledby="co-h">
+        <div class="panel">
+          <h2 id="co-h">Let’s talk</h2>
+          <p>Have a look around, tell me what you think, or get in touch about an interview, an intake, a meeting or possible options. I would love to hear from you.</p>
+          <ul id="clist"></ul>
+        </div>
+        <div class="lant" id="lant"><button class="prop" id="lbtn" aria-label="Lantern: tap to light it">🏮<span class="say" role="status">Make a wish, then say hello!</span></button></div>
+      </section>
+    </div>
+    </main>
+
+    <nav id="bar" aria-label="Main"><i id="barfill"></i>
+      <a class="brand" href="#home" data-go>Senna’s Forest</a><a href="#projects" data-go>Projects</a><a href="#learning" data-go>Learning<span class="lg"> &amp; Experiments</span></a><a href="#about" data-go>About</a><a href="#contact" data-go>Contact</a>
+      <button id="mode" aria-label="Change theme">🌙</button>
+    </nav>
+    <div id="cue" aria-hidden="true">›</div>
+    <div id="cur" aria-hidden="true">🦋</div>
+
+    <div id="detail" hidden role="dialog" aria-modal="true" aria-labelledby="d-h"><button class="back" id="back">🍃 Back to the forest</button><div class="dwrap" id="dbody"></div></div>
+
+      <div id="splash" role="dialog" aria-label="Welcome">
+        <h1>Step into the forest</h1><button id="skip">Skip intro</button>
+      </div>
+  </body>
+</html>
